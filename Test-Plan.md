@@ -24,6 +24,6 @@ En segundo lugar, realizaremos los test que se encuentran dentro de la "Regressi
 
 Hemos realizado un test de performance en el que 500 usuarios intentan acceder a la página al mismo tiempo. Al cargar la web con estos hilos podemos comprobar que algunos de ellos reciben un error en la bd, lo que nos lleva a la conclusión de que para tantas personas la página no responde al 100% como debería pero por otro lado pensamos que es no es una situación que ocurra frecuentemente.
 
-**Enlace a las suites de testing**: [Suites](https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Suites-de-Testing-Definidas)
+**Enlace a las suites de testing**: [Suites](https://github.com/emleopal/emleopal/wiki/Suites-de-testing-definidas)
 
-**Enlace a los test cases definidos**: [Test Cases](https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Test-Cases)
+**Enlace a los test cases definidos**: [Test Cases](https://github.com/emleopal/emleopal/wiki/Test-Cases)
