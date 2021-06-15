@@ -1,4 +1,4 @@
-# EPS Proyect Calidad - Introducción
+# Introducción
 
 ## Descripción del problema a resolver
 La Escuela Politécnica Superior nos ha contactado para desarrollar tests en su portal web, ya que actualmente no tienen ningún plan para ello. Al ser actualmente alumnos de la universidad, se nos ha encargado la tarea de probar la funcionalidad y despliegue de esta página, y recopilar la información que extraigamos para reportarla.
