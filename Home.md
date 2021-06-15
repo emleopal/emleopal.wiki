@@ -41,7 +41,7 @@ En el proyecto existen tres roles: Scrum Master, Tester y QA. Para cumplir con l
                 <td>QA</td>
             </tr>
             <tr>
-                <td><s>Eva Maria León Pallares</s></td>
+                <td>Eva Maria León Pallares</td>
                 <td>Tester</td>
                 <td>Scrum</td>
                 <td>QA</td>
