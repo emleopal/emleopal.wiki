@@ -4,7 +4,7 @@ En este proyecto podrá encontrar los diferentes tests que comprueban el correct
 
 ## SECCIONES DE LA WIKI
 <ol>
-<li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Descripci%C3%B3n-del-problema-a-resolver">Descripción del problema a resolver</a></li>
+<li><a href="https://github.com/emleopal/emleopal/wiki/Descripci%C3%B3n-del-problema-a-resolver">Descripción del problema a resolver</a></li>
 <li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Test-plan">Test Plan</a></li>
 <li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Encode-Guide">Guía de Codificación o Encode Guide</a></li>
 <li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Implementaci%C3%B3n-de-Test-Cases">Implementación de los Tests Cases</a></li>
