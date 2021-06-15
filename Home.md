@@ -5,11 +5,11 @@ En este proyecto podrá encontrar los diferentes tests que comprueban el correct
 ## SECCIONES DE LA WIKI
 <ol>
 <li><a href="https://github.com/emleopal/emleopal/wiki/Descripci%C3%B3n-del-problema-a-resolver">Descripción del problema a resolver</a></li>
-<li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Test-plan">Test Plan</a></li>
-<li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Encode-Guide">Guía de Codificación o Encode Guide</a></li>
-<li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Implementaci%C3%B3n-de-Test-Cases">Implementación de los Tests Cases</a></li>
-<li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Test-Cases">Test cases</a></li>
-<li><a href="https://github.com/agomezmoron/cal-grupo-11-2020/wiki/Suites-de-Testing-Definidas">Suites de testing definidas</a></li>
+<li><a href="https://github.com/emleopal/emleopal/wiki/Test-Plan">Test Plan</a></li>
+<li><a href="https://github.com/emleopal/emleopal/wiki/Gu%C3%ADa-de-codificaci%C3%B3n">Guía de Codificación o Encode Guide</a></li>
+<li><a href="https://github.com/emleopal/emleopal/wiki/Implementaci%C3%B3n-de-los-test-cases">Implementación de los Tests Cases</a></li>
+<li><a href="https://github.com/emleopal/emleopal/wiki/Test-Cases">Test cases</a></li>
+<li><a href="https://github.com/emleopal/emleopal/wiki/Suites-de-testing-definidas">Suites de testing definidas</a></li>
 </ol>
 
 ### Calendario de roles del proyecto
