@@ -1,6 +1,4 @@
-# EPS Proyect Calidad - Test Cases
-Grupo 11
-
+# Test Cases
 ## Test Cases
 En este documento se muestran los distintos casos de prueba que se han llevado a cabo por parte del equipo.
 
