@@ -1,4 +1,4 @@
-# EPS Proyect Calidad - Encode Guide
+# Encode Guide
 
 ## Definición de una guía de codificación:
 En este apartado definimos una serie de normas para desarrollar software de manera en la que todos los miembros programemos de una forma similar.
@@ -6,7 +6,7 @@ En este apartado definimos una serie de normas para desarrollar software de mane
 ### Guía de Codificación:
 El perfil de Java Code Style Formatter elegido por el tester es el Eclipse[built-in], que tras su estudio completo ha determinado que establece el formato idóneo.
 
-Enlace al archivo: [epsformat.xml](https://github.com/agomezmoron/cal-grupo-11-2020/blob/master/epsformat.xml)
+Enlace al archivo: [epsformat.xml](https://github.com/emleopal/emleopal/blob/main/epsformat.xml)
 
 ### Buenas prácticas:
 
