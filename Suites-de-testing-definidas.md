@@ -1,5 +1,4 @@
-# EPS Proyect Calidad - Testing Suites
-Grupo 11
+# Testing Suites
 
 ## Suites de testing definidas
 Diferenciamos dos tipos de suites de testing de aceptación y regresión
